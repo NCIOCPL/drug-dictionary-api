@@ -1,2 +1,2 @@
 # Karate tool
-This is Karate 0.9.5 downloaded from https://dl.bintray.com/ptrthomas/karate/.
+This is Karate 1.5.2. Run it with Java 17 or later.

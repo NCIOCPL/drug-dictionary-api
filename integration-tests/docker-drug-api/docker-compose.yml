@@ -54,7 +54,7 @@ services:
     ## Commenting out the test container as there seem to be some
     ## performance issues with Karate + API + ES running in docker.
     # test-container:
-    #     image: openjdk:11
+    #     image: eclipse-temurin:17
     #     volumes:
     #         - ..:/usr/src/app
     #     environment:
